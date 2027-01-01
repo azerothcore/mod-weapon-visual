@@ -10,6 +10,7 @@
 #include "Chat.h"
 #include "ScriptedGossip.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Chat.h"
 
 using namespace std;
